@@ -1,0 +1,138 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f8fb;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#58cc02;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    background:white;
+    color:#333;
+    padding:18px;
+    border-radius:15px;
+    width:150px;
+    box-shadow:0 5px 12px rgba(0,0,0,.15);
+}
+
+.card h3{
+    margin:10px 0;
+    color:#58cc02;
+}
+
+/* Languages */
+
+.languages{
+    padding:40px;
+    text-align:center;
+}
+
+.languages h2{
+    margin-bottom:30px;
+}
+
+.language-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.language-grid button{
+
+    background:white;
+    border:none;
+    padding:20px;
+    font-size:18px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+
+}
+
+.language-grid button:hover{
+
+    background:#58cc02;
+    color:white;
+    transform:translateY(-5px);
+
+}
+
+/* Lessons */
+
+.lessons{
+
+    padding:40px;
+    text-align:center;
+
+}
+
+.lessons h2{
+    margin-bottom:25px;
+}
+
+.lesson{
+
+    width:260px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:50px;
+    font-size:20px;
+    font-weight:bold;
+    color:white;
+
+}
+
+.completed{
+
+    background:#58cc02;
+
+}
+
+.current{
+
+    background:#1cb0f6;
+
+}
+
+.locked{
+
+    background:#bdbdbd;
+
+}
+
+/* Footer */
+
+footer{
+
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+
+}
